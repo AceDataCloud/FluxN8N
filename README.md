@@ -17,7 +17,7 @@ n8n Cloud offers a community node in the node picker only after n8n verifies it.
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=fluxn8n_readme_api_key).
-2. Open **General application**. Copy its API key or choose **Manage Keys → Create** for a separate n8n key.
+2. Find **General application**. If no key is shown on the card, select **Create API Key** first. Then copy its API key or choose **Manage Keys → Create** for a separate n8n key.
 3. Check Flux service access, current pricing and balance. If **Allowed APIs** is enabled, include both `/flux/images` and `/flux/tasks`.
 
 ![Copy a key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/FluxDify/202b6e07e08a43c07292b74299c9a11e645c9c0b/_assets/tutorial/get-api-key-en.png)
