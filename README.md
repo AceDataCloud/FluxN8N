@@ -22,8 +22,6 @@ Sign in to Applications and copy the API key from the General Application card.
 
 ![Copy a key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/FluxDify/202b6e07e08a43c07292b74299c9a11e645c9c0b/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate key](https://raw.githubusercontent.com/AceDataCloud/FluxDify/202b6e07e08a43c07292b74299c9a11e645c9c0b/_assets/tutorial/create-api-key-en.png)
-
 Copy only the API token. Do not include `Bearer `, quotes or a platform management token, and do not put the token into a prompt or workflow export.
 
 ## 3. Save the credential in n8n
